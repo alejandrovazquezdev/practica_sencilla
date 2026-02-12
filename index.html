@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<!-- DOCTYPE declara que este es un documento HTML5 -->
+
+<html lang="es">
+<!-- Etiqueta raíz de HTML, lang especifica el idioma -->
+
+<head>
+    <!-- La sección head contiene metadatos y configuración, no se ve en la página -->
+    
+    <meta charset="UTF-8">
+    <!-- Define la codificación de caracteres (UTF-8 es lo estándar) -->
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Hace que la página sea responsive en dispositivos móviles -->
+    
+    <title>Mi Primera Página Web</title>
+    <!-- El título que aparece en la pestaña del navegador -->
+    
+    <link rel="stylesheet" href="styles.css">
+    <!-- Vincula el archivo CSS para aplicar estilos -->
+</head>
+
+<body>
+    <!-- El body contiene todo lo visible en la página -->
+    
+    <!-- Encabezado principal -->
+    <h1>¡Bienvenido al Aprendizaje de HTML, CSS y JavaScript!</h1>
+    
+    <!-- Párrafo de introducción -->
+    <p>Este es un ejemplo básico con comentarios para aprender.</p>
+    
+    <!-- Sección con contenido agrupado -->
+    <section>
+        <h2>Lo Básico de HTML</h2>
+        <p>HTML es el lenguaje para estructurar el contenido de las páginas web.</p>
+        
+        <!-- Lista sin orden (bullets) -->
+        <ul>
+            <li>H1-H6: Encabezados (H1 es el más importante)</li>
+            <li>P: Párrafos</li>
+            <li>DIV: Contenedor genérico</li>
+            <li>SPAN: Contenedor inline para texto</li>
+        </ul>
+    </section>
+    
+    <!-- Sección interactiva -->
+    <section>
+        <h2>Interacción con JavaScript</h2>
+        
+        <!-- Input para capturar texto del usuario -->
+        <input 
+            type="text" 
+            id="miInput" 
+            placeholder="Escribe tu nombre aquí"
+        >
+        
+        <!-- Botón que ejecuta una función JavaScript cuando se hace clic -->
+        <button onclick="saludar()">Saludar</button>
+        
+        <!-- Párrafo donde se mostrará el resultado -->
+        <p id="resultado"></p>
+    </section>
+    
+    <!-- Otra sección con ejemplos -->
+    <section>
+        <h2>Elementos Comunes</h2>
+        
+        <!-- Imagen -->
+        <img 
+            src="https://via.placeholder.com/200" 
+            alt="Imagen de ejemplo"
+        >
+        
+        <!-- Enlace a otra página -->
+        <a href="https://www.google.com" target="_blank">
+            Ir a Google (abre en pestaña nueva)
+        </a>
+    </section>
+    
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2026 - Mi primera página web</p>
+    </footer>
+    
+    <!-- Vincula el archivo JavaScript al final del body -->
+    <!-- Se pone al final para que cargue después del HTML -->
+    <script src="script.js"></script>
+</body>
+
+</html>
